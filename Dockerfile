@@ -21,7 +21,7 @@ RUN bun build src/index.ts \
 	--sourcemap \
 	--outfile server
 
-FROM gcr.io/distroless/base:nonroot@sha256:b829eafe301110cc1d4e506c54a34d3bec972934911e26c10cbd2900f85ab252
+FROM gcr.io/distroless/base:nonroot@sha256:90ec1ffea069bc956aefca8e868eaf22db7126950e25fc63913c07a5c518ec75
 
 WORKDIR /app
 
