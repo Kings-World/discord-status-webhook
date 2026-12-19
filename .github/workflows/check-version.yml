@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Automatic Release
-        uses: SerenModz21/github-action-npm-release@e9690ff30616b0747a9d9f641a08b56748bee245 # master
+        uses: SerenModz21/github-action-npm-release@d9a2ecfb00f911fdde953b119552ce5fb0ef45a4 # master
         id: release
 
       - name: Display Release ID
